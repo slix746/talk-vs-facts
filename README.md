@@ -109,7 +109,7 @@ This app talks about real people, so being fair matters more than being dramatic
 ## Run it locally
 
 ```bash
-git clone https://github.com/Housofalex/talk-vs-facts.git
+git clone https://github.com/slix746/talk-vs-facts.git
 cd talk-vs-facts
 npm install
 ```
